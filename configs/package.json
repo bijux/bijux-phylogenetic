@@ -29,6 +29,6 @@
     "styled-components": "^6.4.1",
     "undici": "^6.27.0",
     "glob": "^14.0.4",
-    "minimatch": "^11.0.5"
+    "minimatch": "^11.0.10"
   }
 }
